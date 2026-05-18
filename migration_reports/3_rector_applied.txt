@@ -1,0 +1,1881 @@
+PHP Deprecated:  Non-canonical cast (double) is deprecated, use the (float) cast instead in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\nikic\php-parser\lib\PhpParser\PrettyPrinter\Standard.php on line 202
+Deprecated: Non-canonical cast (double) is deprecated, use the (float) cast instead in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\nikic\php-parser\lib\PhpParser\PrettyPrinter\Standard.php on line 202
+PHP Deprecated:  Method ReflectionMethod::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\src\Util\Reflection\PrivatesAccessor.php on line 61
+Deprecated: Method ReflectionMethod::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\src\Util\Reflection\PrivatesAccessor.php on line 61
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 114
+PHP Deprecated:  Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in C:\Users\safiu\PhpstormProjects\dorama-tracker\vendor\rector\rector\vendor\symfony\console\Command\Command.php on line 128
+  0/20 [>---------------------------]   0%[1G[2K  4/20 [=====>----------------------]  20%[1G[2K 20/20 [============================] 100%
+20 files with changes
+=====================
+
+1) src/Repositories/FriendshipRepository.php:8
+
+    ---------- begin diff ----------
+@@ @@
+
+ class FriendshipRepository
+ {
+-    private Database $db;
++    private readonly Database $db;
+
+     public function __construct()
+     {
+@@ @@
+
+             $stmt = $this->db->execute($sql, ['userId' => $userId]);
+             return $stmt->fetchAll(PDO::FETCH_ASSOC);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to get user friends", ['user_id' => $userId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to get user friends", ['user_id' => $userId, 'error' => $exception->getMessage()]);
+             return [];
+         }
+     }
+@@ @@
+             foreach ($results as $result) {
+                 $requests[] = FriendshipDTO::fromArray($result);
+             }
++
+             return $requests;
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to get pending requests", ['user_id' => $userId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to get pending requests", ['user_id' => $userId, 'error' => $exception->getMessage()]);
+             return [];
+         }
+     }
+@@ @@
+                     VALUES (:userId, :friendId, 'pending')";
+             $stmt = $this->db->prepare($sql);
+             return $stmt->execute(['userId' => $userId, 'friendId' => $friendId]);
+-        } catch (\Exception $e) {
++        } catch (\Exception $exception) {
+             Logger::error("Failed to send friend request", [
+                 'user_id' => $userId,
+                 'friend_id' => $friendId,
+-                'error' => $e->getMessage()
++                'error' => $exception->getMessage()
+             ]);
+             return false;
+         }
+@@ @@
+                     WHERE id = :id";
+             $stmt = $this->db->prepare($sql);
+             return $stmt->execute(['id' => $requestId]);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to accept friend request", ['request_id' => $requestId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to accept friend request", ['request_id' => $requestId, 'error' => $exception->getMessage()]);
+             return false;
+         }
+     }
+@@ @@
+             $sql = "DELETE FROM friendships WHERE id = :id";
+             $stmt = $this->db->prepare($sql);
+             return $stmt->execute(['id' => $requestId]);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to reject friend request", ['request_id' => $requestId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to reject friend request", ['request_id' => $requestId, 'error' => $exception->getMessage()]);
+             return false;
+         }
+     }
+@@ @@
+                     OR (user_id = :friendId AND friend_id = :userId)";
+             $stmt = $this->db->prepare($sql);
+             return $stmt->execute(['userId' => $userId, 'friendId' => $friendId]);
+-        } catch (\Exception $e) {
++        } catch (\Exception $exception) {
+             Logger::error("Failed to remove friend", [
+                 'user_id' => $userId,
+                 'friend_id' => $friendId,
+-                'error' => $e->getMessage()
++                'error' => $exception->getMessage()
+             ]);
+             return false;
+         }
+@@ @@
+
+             $stmt = $this->db->execute($sql, ['userId' => $userId, 'friendId' => $friendId]);
+             return (bool)$stmt->fetch();
+-        } catch (\Exception $e) {
++        } catch (\Exception) {
+             return false;
+         }
+     }
+    ----------- end diff -----------
+
+Applied rules:
+ * CatchExceptionNameMatchingTypeRector
+ * NewlineAfterStatementRector
+ * RemoveUnusedVariableInCatchRector
+ * ReadOnlyPropertyRector
+
+
+2) src/Repositories/ReviewRepository.php:7
+
+    ---------- begin diff ----------
+@@ @@
+
+ class ReviewRepository
+ {
+-    private Database $db;
++    private readonly Database $db;
+
+     public function __construct()
+     {
+@@ @@
+
+             $stmt = $this->db->execute($sql, ['dramaId' => $dramaId]);
+             return $stmt->fetchAll(PDO::FETCH_ASSOC);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to get drama reviews", ['drama_id' => $dramaId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to get drama reviews", ['drama_id' => $dramaId, 'error' => $exception->getMessage()]);
+             return [];
+         }
+     }
+@@ @@
+             $stmt = $this->db->execute($sql, ['userId' => $userId, 'dramaId' => $dramaId]);
+             $result = $stmt->fetch(PDO::FETCH_ASSOC);
+             return $result ?: null;
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to get user review", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to get user review", ['error' => $exception->getMessage()]);
+             return null;
+         }
+     }
+@@ @@
+                 'rating' => $rating,
+                 'content' => $content
+             ]);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to add review", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to add review", ['error' => $exception->getMessage()]);
+             return false;
+         }
+     }
+    ----------- end diff -----------
+
+Applied rules:
+ * CatchExceptionNameMatchingTypeRector
+ * ReadOnlyPropertyRector
+
+
+3) src/Repositories/UserDramaRepository.php:8
+
+    ---------- begin diff ----------
+@@ @@
+
+ class UserDramaRepository
+ {
+-    private Database $db;
++    private readonly Database $db;
+
+     public function __construct()
+     {
+@@ @@
+             foreach ($results as $result) {
+                 $items[] = UserDramaDTO::fromArray($result);
+             }
++
+             return $items;
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to get user dramas", ['user_id' => $userId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to get user dramas", ['user_id' => $userId, 'error' => $exception->getMessage()]);
+             return [];
+         }
+     }
+@@ @@
+                     'rating' => $result['rating']
+                 ];
+             }
++
+             return $items;
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to get recently added", ['user_id' => $userId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to get recently added", ['user_id' => $userId, 'error' => $exception->getMessage()]);
+             return [];
+         }
+     }
+@@ @@
+                 'average_rating' => round($stats['avg_rating'] ?? 0, 1),
+                 'countries_stats' => $countriesStats
+             ];
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to get user stats", ['user_id' => $userId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to get user stats", ['user_id' => $userId, 'error' => $exception->getMessage()]);
+             return [
+                 'total_watched' => 0,
+                 'in_progress' => 0,
+@@ @@
+                 'dramaId' => $dramaId,
+                 'status' => $status
+             ]);
+-        } catch (\Exception $e) {
++        } catch (\Exception $exception) {
+             Logger::error("Failed to add drama to user list", [
+                 'user_id' => $userId,
+                 'drama_id' => $dramaId,
+-                'error' => $e->getMessage()
++                'error' => $exception->getMessage()
+             ]);
+             return false;
+         }
+@@ @@
+                     WHERE id = :id";
+             $stmt = $this->db->prepare($sql);
+             return $stmt->execute(['status' => $status, 'id' => $userDramaId]);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to update drama status", ['id' => $userDramaId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to update drama status", ['id' => $userDramaId, 'error' => $exception->getMessage()]);
+             return false;
+         }
+     }
+@@ @@
+                     WHERE id = :id";
+             $stmt = $this->db->prepare($sql);
+             return $stmt->execute(['rating' => $rating, 'id' => $userDramaId]);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to update drama rating", ['id' => $userDramaId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to update drama rating", ['id' => $userDramaId, 'error' => $exception->getMessage()]);
+             return false;
+         }
+     }
+@@ @@
+                     WHERE id = :id";
+             $stmt = $this->db->prepare($sql);
+             return $stmt->execute(['review' => $review, 'id' => $userDramaId]);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to add review", ['id' => $userDramaId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to add review", ['id' => $userDramaId, 'error' => $exception->getMessage()]);
+             return false;
+         }
+     }
+@@ @@
+             $sql = "DELETE FROM user_dramas WHERE id = :id";
+             $stmt = $this->db->prepare($sql);
+             return $stmt->execute(['id' => $userDramaId]);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to remove drama from user list", ['id' => $userDramaId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to remove drama from user list", ['id' => $userDramaId, 'error' => $exception->getMessage()]);
+             return false;
+         }
+     }
+@@ @@
+             $sql = "SELECT id FROM user_dramas WHERE user_id = :userId AND drama_id = :dramaId LIMIT 1";
+             $stmt = $this->db->execute($sql, ['userId' => $userId, 'dramaId' => $dramaId]);
+             return (bool)$stmt->fetch();
+-        } catch (\Exception $e) {
++        } catch (\Exception) {
+             return false;
+         }
+     }
+@@ @@
+             $stmt = $this->db->execute($sql, ['userId' => $userId, 'dramaId' => $dramaId]);
+             $result = $stmt->fetch(PDO::FETCH_ASSOC);
+             return $result ? (int)$result['id'] : null;
+-        } catch (\Exception $e) {
++        } catch (\Exception) {
+             return null;
+         }
+     }
+    ----------- end diff -----------
+
+Applied rules:
+ * CatchExceptionNameMatchingTypeRector
+ * NewlineAfterStatementRector
+ * RemoveUnusedVariableInCatchRector
+ * ReadOnlyPropertyRector
+
+
+4) src/Repositories/UserRepository.php:8
+
+    ---------- begin diff ----------
+@@ @@
+
+ class UserRepository
+ {
+-    private Database $db;
++    private readonly Database $db;
+
+     public function __construct()
+     {
+@@ @@
+             if ($result) {
+                 return UserDTO::fromArray($result);
+             }
++
+             return null;
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to find user by id", ['id' => $id, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to find user by id", ['id' => $id, 'error' => $exception->getMessage()]);
+             return null;
+         }
+     }
+@@ @@
+             if ($result) {
+                 return UserDTO::fromArray($result);
+             }
++
+             return null;
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to find user by email", ['email' => $email, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to find user by email", ['email' => $email, 'error' => $exception->getMessage()]);
+             return null;
+         }
+     }
+@@ @@
+             if ($result) {
+                 return UserDTO::fromArray($result);
+             }
++
+             return null;
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to find user by username", ['username' => $username, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to find user by username", ['username' => $username, 'error' => $exception->getMessage()]);
+             return null;
+         }
+     }
+@@ @@
+                     LIMIT 10";
+
+             $stmt = $this->db->execute($sql, [
+-                'query' => "%{$query}%",
++                'query' => sprintf('%%%s%%', $query),
+                 'excludeUserId' => $excludeUserId
+             ]);
+
+@@ @@
+             }
+
+             return $users;
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to search users", ['query' => $query, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to search users", ['query' => $query, 'error' => $exception->getMessage()]);
+             return [];
+         }
+     }
+@@ @@
+             $stmt->execute([
+                 'username' => $data['username'],
+                 'email' => $data['email'],
+-                'password_hash' => password_hash($data['password'], PASSWORD_DEFAULT),
++                'password_hash' => password_hash((string) $data['password'], PASSWORD_DEFAULT),
+                 'bio' => $data['bio'] ?? null,
+                 'role' => $data['role'] ?? 'user'
+             ]);
+@@ @@
+
+             $id = (int)$this->db->lastInsertId();
+             return $this->findById($id);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to create user", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to create user", ['error' => $exception->getMessage()]);
+             return null;
+         }
+     }
+@@ @@
+             $sql = "UPDATE users SET avatar = :avatar WHERE id = :id";
+             $stmt = $this->db->prepare($sql);
+             return $stmt->execute(['avatar' => $avatarPath, 'id' => $userId]);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to update avatar", ['user_id' => $userId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to update avatar", ['user_id' => $userId, 'error' => $exception->getMessage()]);
+             return false;
+         }
+     }
+@@ @@
+             $sql = "UPDATE users SET username = :username WHERE id = :id";
+             $stmt = $this->db->prepare($sql);
+             return $stmt->execute(['username' => $username, 'id' => $userId]);
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to update username", ['user_id' => $userId, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to update username", ['user_id' => $userId, 'error' => $exception->getMessage()]);
+             return false;
+         }
+     }
+@@ @@
+             $stmt = $this->db->execute($sql, ['email' => $email]);
+             $result = $stmt->fetch(PDO::FETCH_ASSOC);
+
+-            if ($result && password_verify($password, $result['password_hash'])) {
++            if ($result && password_verify($password, (string) $result['password_hash'])) {
+                 unset($result['password_hash']);
+                 return UserDTO::fromArray($result);
+             }
++
+             return null;
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to verify password", ['email' => $email, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to verify password", ['email' => $email, 'error' => $exception->getMessage()]);
+             return null;
+         }
+     }
+    ----------- end diff -----------
+
+Applied rules:
+ * CatchExceptionNameMatchingTypeRector
+ * EncapsedStringsToSprintfRector
+ * NewlineAfterStatementRector
+ * NullToStrictStringFuncCallArgRector
+ * ReadOnlyPropertyRector
+
+
+5) src/Controllers/AdminController.php:1
+
+    ---------- begin diff ----------
+@@ @@
+
+ namespace DoramaTracker\Controllers;
+
++use DoramaTracker\Core\Database;
++use DoramaTracker\DTO\DramaDTO;
+ use DoramaTracker\Core\Controller;
+ use DoramaTracker\Core\Logger;
+ use DoramaTracker\Core\Exceptions\ValidationException;
+@@ @@
+
+ class AdminController extends Controller
+ {
+-    private DramaRepository $dramaRepository;
++    private readonly DramaRepository $dramaRepository;
+
+     public function __construct()
+     {
+@@ @@
+         try {
+             $this->requireAdmin();
+
+-            $db = \DoramaTracker\Core\Database::getInstance();
++            $db = Database::getInstance();
+
+             $stmt = $db->execute("SELECT COUNT(*) as count FROM users");
+             $totalUsers = $stmt->fetch()['count'];
+@@ @@
+                 'totalDramas' => $totalDramas,
+                 'totalReviews' => $totalReviews,
+             ]);
+-        } catch (\Exception $e) {
+-            Logger::error("Admin index error", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Admin index error", ['error' => $exception->getMessage()]);
+             return $this->render('admin/index', ['error' => 'Доступ запрещен. Требуются права администратора.']);
+         }
+     }
+@@ @@
+                 ],
+                 'search' => $search,
+             ]);
+-        } catch (\Exception $e) {
+-            Logger::error("Admin dramas error", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Admin dramas error", ['error' => $exception->getMessage()]);
+             return $this->render('admin/dramas', ['error' => 'Ошибка загрузки списка дорам']);
+         }
+     }
+@@ @@
+                 throw new ValidationException('Название, страна и флаг обязательны');
+             }
+
+-            $db = \DoramaTracker\Core\Database::getInstance();
++            $db = Database::getInstance();
+             $sql = "INSERT INTO dramas (title, country, country_flag, year, episodes, description) 
+                     VALUES (:title, :country, :country_flag, :year, :episodes, :description)";
+
+@@ @@
+             $stmt->execute([
+                 'title' => $body['title'],
+                 'country' => $body['country'],
+-                'country_flag' => strtolower($body['country_flag']),
+-                'year' => !empty($body['year']) ? (int) $body['year'] : null,
+-                'episodes' => !empty($body['episodes']) ? (int) $body['episodes'] : 0,
++                'country_flag' => strtolower((string) $body['country_flag']),
++                'year' => empty($body['year']) ? null : (int) $body['year'],
++                'episodes' => empty($body['episodes']) ? 0 : (int) $body['episodes'],
+                 'description' => $body['description'] ?? null,
+             ]);
+
+-            $_SESSION['flash_success'] = "Дорама '{$body['title']}' успешно добавлена";
++            $_SESSION['flash_success'] = sprintf("Дорама '%s' успешно добавлена", $body['title']);
+             Logger::info("Drama added by admin", [
+                 'title' => $body['title'],
+                 'admin' => $this->currentUser['username'],
+@@ @@
+             }
+
+             $drama = $this->dramaRepository->findById((int) $id);
+-            if (!$drama) {
++            if (!$drama instanceof DramaDTO) {
+                 throw new ValidationException('Дорама не найдена');
+             }
+
+@@ @@
+             }
+
+             $drama = $this->dramaRepository->findById((int) $id);
+-            if (!$drama) {
++            if (!$drama instanceof DramaDTO) {
+                 throw new ValidationException('Дорама не найдена');
+             }
+
+@@ @@
+             $body = $params['_request']['body'];
+             $this->validateCsrfToken($body['csrf_token'] ?? '');
+
+-            $db = \DoramaTracker\Core\Database::getInstance();
++            $db = Database::getInstance();
+             $sql = "UPDATE dramas SET 
+                         title = :title,
+                         country = :country,
+@@ @@
+             $stmt->execute([
+                 'title' => $body['title'],
+                 'country' => $body['country'],
+-                'country_flag' => strtolower($body['country_flag']),
+-                'year' => !empty($body['year']) ? (int) $body['year'] : null,
+-                'episodes' => !empty($body['episodes']) ? (int) $body['episodes'] : 0,
++                'country_flag' => strtolower((string) $body['country_flag']),
++                'year' => empty($body['year']) ? null : (int) $body['year'],
++                'episodes' => empty($body['episodes']) ? 0 : (int) $body['episodes'],
+                 'description' => $body['description'] ?? null,
+                 'id' => $id,
+             ]);
+
+-            $_SESSION['flash_success'] = "Дорама '{$body['title']}' успешно обновлена";
++            $_SESSION['flash_success'] = sprintf("Дорама '%s' успешно обновлена", $body['title']);
+             Logger::info("Drama updated by admin", [
+                 'id' => $id,
+                 'admin' => $this->currentUser['username'],
+@@ @@
+                 throw new ValidationException('ID дорамы не указан');
+             }
+
+-            $db = \DoramaTracker\Core\Database::getInstance();
++            $db = Database::getInstance();
+             $sql = "DELETE FROM dramas WHERE id = :id";
+             $stmt = $db->prepare($sql);
+             $stmt->execute(['id' => $id]);
+@@ @@
+                 'id' => $id,
+                 'admin' => $this->currentUser['username'],
+             ]);
+-        } catch (\Exception $e) {
++        } catch (\Exception $exception) {
+             $_SESSION['flash_error'] = 'Ошибка при удалении дорамы';
+-            Logger::error("Admin delete drama error", ['error' => $e->getMessage()]);
++            Logger::error("Admin delete drama error", ['error' => $exception->getMessage()]);
+         }
+
+         $this->redirect('/admin/dramas');
+@@ @@
+                 mkdir($uploadDir, 0777, true);
+             }
+
+-            $extension = strtolower(pathinfo($file['name'], PATHINFO_EXTENSION));
++            $extension = strtolower(pathinfo((string) $file['name'], PATHINFO_EXTENSION));
+             $filename = 'poster_' . $dramaId . '_' . time() . '.' . $extension;
+             $targetPath = $uploadDir . $filename;
+
+@@ @@
+             if (move_uploaded_file($file['tmp_name'], $targetPath)) {
+                 $posterUrl = '/uploads/posters/' . $filename;
+
+-                $db = \DoramaTracker\Core\Database::getInstance();
++                $db = Database::getInstance();
+                 $sql = "UPDATE dramas SET poster = :poster WHERE id = :id";
+                 $stmt = $db->prepare($sql);
+                 $stmt->execute(['poster' => $posterUrl, 'id' => $dramaId]);
+    ----------- end diff -----------
+
+Applied rules:
+ * FlipTypeControlToUseExclusiveTypeRector
+ * ExplicitBoolCompareRector
+ * SwitchNegatedTernaryRector
+ * CatchExceptionNameMatchingTypeRector
+ * EncapsedStringsToSprintfRector
+ * NullToStrictStringFuncCallArgRector
+ * ReadOnlyPropertyRector
+
+
+6) src/Controllers/AuthController.php:1
+
+    ---------- begin diff ----------
+@@ @@
+
+ namespace DoramaTracker\Controllers;
+
++use DoramaTracker\DTO\UserDTO;
+ use DoramaTracker\Core\Controller;
+ use DoramaTracker\Core\Exceptions\ValidationException;
+ use DoramaTracker\Core\Logger;
+@@ @@
+
+ class AuthController extends Controller
+ {
+-    private UserRepository $userRepository;
++    private readonly UserRepository $userRepository;
+
+     public function __construct()
+     {
+@@ @@
+             if ($this->currentUser) {
+                 $this->redirect('/dashboard');
+             }
++
+             return $this->render('auth/login');
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to show login page", ['error' => $e->getMessage()]);
+-            throw $e;
++        } catch (\Exception $exception) {
++            Logger::error("Failed to show login page", ['error' => $exception->getMessage()]);
++            throw $exception;
+         }
+     }
+
+@@ @@
+             $email = trim($body['email'] ?? '');
+             $password = $body['password'] ?? '';
+
+-            if (empty($email) || empty($password)) {
++            if ($email === '' || $email === '0' || empty($password)) {
+                 throw new ValidationException('Email и пароль обязательны');
+             }
+
+@@ @@
+
+             $user = $this->userRepository->verifyPassword($email, $password);
+
+-            if ($user) {
++            if ($user instanceof UserDTO) {
+                 $_SESSION['user_id'] = $user->id;
+                 $_SESSION['username'] = $user->username;
+                 $_SESSION['email'] = $user->email;
+@@ @@
+                 } else {
+                     $this->redirect('/dashboard');
+                 }
++
+                 return '';
+             }
+
+@@ @@
+             if ($this->currentUser) {
+                 $this->redirect('/dashboard');
+             }
++
+             return $this->render('auth/register');
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to show register page", ['error' => $e->getMessage()]);
+-            throw $e;
++        } catch (\Exception $exception) {
++            Logger::error("Failed to show register page", ['error' => $exception->getMessage()]);
++            throw $exception;
+         }
+     }
+
+@@ @@
+
+             $errors = [];
+
+-            if (empty($username) || empty($email) || empty($password)) {
++            if ($username === '' || $username === '0' || ($email === '' || $email === '0') || empty($password)) {
+                 throw new ValidationException('Все поля обязательны для заполнения');
+             }
+
+@@ @@
+                 $errors['email'] = 'Введите корректный email адрес';
+             }
+
+-            if (strlen($password) < 6) {
++            if (strlen((string) $password) < 6) {
+                 $errors['password'] = 'Пароль должен содержать минимум 6 символов';
+             }
+
+-            if ($this->userRepository->findByEmail($email)) {
++            if ($this->userRepository->findByEmail($email) instanceof UserDTO) {
+                 $errors['email'] = 'Пользователь с таким email уже существует';
+             }
+
+-            if ($this->userRepository->findByUsername($username)) {
++            if ($this->userRepository->findByUsername($username) instanceof UserDTO) {
+                 $errors['username'] = 'Пользователь с таким именем уже существует';
+             }
+
+-            if (!empty($errors)) {
++            if ($errors !== []) {
+                 throw new ValidationException('Ошибка валидации', $errors);
+             }
+
+@@ @@
+                 'password' => $password,
+             ]);
+
+-            if ($user) {
++            if ($user instanceof UserDTO) {
+                 Logger::info("New user registered", ['username' => $username, 'email' => $email, 'user_id' => $user->id]);
+                 return $this->render('auth/login', [
+                     'success' => 'Регистрация успешна! Теперь вы можете войти.',
+                 ]);
+-            } else {
+-                throw new \Exception('Failed to create user');
+             }
++            throw new \Exception('Failed to create user');
+         } catch (ValidationException $e) {
+             return $this->render('auth/register', [
+                 'error' => $e->getMessage(),
+@@ @@
+
+             session_start();
+             $_SESSION['flash_success'] = 'Вы успешно вышли из системы';
+-        } catch (\Exception $e) {
+-            Logger::error("Logout error", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Logout error", ['error' => $exception->getMessage()]);
+         }
+
+         $this->redirect('/login');
+    ----------- end diff -----------
+
+Applied rules:
+ * FlipTypeControlToUseExclusiveTypeRector
+ * ExplicitBoolCompareRector
+ * CatchExceptionNameMatchingTypeRector
+ * NewlineAfterStatementRector
+ * RemoveAlwaysElseRector
+ * NullToStrictStringFuncCallArgRector
+ * ReadOnlyPropertyRector
+ * DisallowedEmptyRuleFixerRector
+
+
+7) src/Controllers/CatalogController.php:1
+
+    ---------- begin diff ----------
+@@ @@
+
+ namespace DoramaTracker\Controllers;
+
++use DoramaTracker\DTO\DramaDTO;
+ use DoramaTracker\Core\Controller;
+ use DoramaTracker\Core\Logger;
+ use DoramaTracker\Core\Exceptions\ValidationException;
+@@ @@
+
+ class CatalogController extends Controller
+ {
+-    private DramaRepository $dramaRepository;
+-    private ReviewRepository $reviewRepository;
++    private readonly DramaRepository $dramaRepository;
+
++    private readonly ReviewRepository $reviewRepository;
++
+     public function __construct()
+     {
+         parent::__construct();
+@@ @@
+                     'total' => $result['total']
+                 ]
+             ]);
+-        } catch (\Exception $e) {
+-            Logger::error("Catalog index error", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Catalog index error", ['error' => $exception->getMessage()]);
+             return $this->render('catalog/index', [
+                 'dramas' => [],
+                 'countries' => [],
+@@ @@
+             }
+
+             $drama = $this->dramaRepository->findById((int)$id);
+-            if (!$drama) {
++            if (!$drama instanceof DramaDTO) {
+                 return $this->render('catalog/index', ['error' => 'Сериал не найден']);
+             }
+
+@@ @@
+                 'canReview' => $canReview,
+                 'userReview' => $userReview
+             ]);
+-        } catch (\Exception $e) {
+-            Logger::error("Catalog show error", ['id' => $params['id'] ?? null, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Catalog show error", ['id' => $params['id'] ?? null, 'error' => $exception->getMessage()]);
+             return $this->render('catalog/index', ['error' => 'Ошибка загрузки информации о сериале']);
+         }
+     }
+@@ @@
+                 throw new ValidationException('Оценка должна быть от 1 до 10');
+             }
+
+-            if (empty($content)) {
++            if ($content === '' || $content === '0') {
+                 throw new ValidationException('Текст отзыва не может быть пустым');
+             }
+    ----------- end diff -----------
+
+Applied rules:
+ * FlipTypeControlToUseExclusiveTypeRector
+ * ExplicitBoolCompareRector
+ * CatchExceptionNameMatchingTypeRector
+ * NewlineAfterStatementRector
+ * ReadOnlyPropertyRector
+ * DisallowedEmptyRuleFixerRector
+
+
+8) src/Controllers/FriendsController.php:1
+
+    ---------- begin diff ----------
+@@ @@
+
+ namespace DoramaTracker\Controllers;
+
++use DoramaTracker\DTO\UserDTO;
+ use DoramaTracker\Core\Controller;
+ use DoramaTracker\Core\Logger;
+ use DoramaTracker\Repositories\FriendshipRepository;
+@@ @@
+
+ class FriendsController extends Controller
+ {
+-    private FriendshipRepository $friendshipRepository;
+-    private UserRepository $userRepository;
++    private readonly FriendshipRepository $friendshipRepository;
+
++    private readonly UserRepository $userRepository;
++
+     public function __construct()
+     {
+         parent::__construct();
+@@ @@
+                 'friends' => $friends,
+                 'pendingRequests' => $pendingRequests
+             ]);
+-        } catch (\Exception $e) {
+-            Logger::error("Friends index error", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Friends index error", ['error' => $exception->getMessage()]);
+             return $this->render('friends/index', [
+                 'friends' => [],
+                 'pendingRequests' => [],
+@@ @@
+             }
+
+             return $this->json(['users' => $usersData]);
+-        } catch (\Exception $e) {
+-            Logger::error("Friend search error", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Friend search error", ['error' => $exception->getMessage()]);
+             return $this->json(['error' => 'Ошибка поиска'], 500);
+         }
+     }
+@@ @@
+                 $_SESSION['flash_error'] = 'Нельзя добавить себя в друзья';
+             } else {
+                 $targetUser = $this->userRepository->findById((int)$userId);
+-                if (!$targetUser) {
++                if (!$targetUser instanceof UserDTO) {
+                     $_SESSION['flash_error'] = 'Пользователь не найден';
+                 } elseif ($this->friendshipRepository->areFriends($this->currentUser['id'], (int)$userId)) {
+                     $_SESSION['flash_error'] = 'Вы уже друзья';
+@@ @@
+                 } else {
+                     $success = $this->friendshipRepository->sendRequest($this->currentUser['id'], (int)$userId);
+                     if ($success) {
+-                        $_SESSION['flash_success'] = "Заявка пользователю '{$targetUser->username}' отправлена";
++                        $_SESSION['flash_success'] = sprintf("Заявка пользователю '%s' отправлена", $targetUser->username);
+                         Logger::info("Friend request sent", [
+                             'from_user' => $this->currentUser['id'],
+                             'to_user' => $userId
+@@ @@
+                     }
+                 }
+             }
+-        } catch (\Exception $e) {
+-            Logger::error("Send friend request error", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Send friend request error", ['error' => $exception->getMessage()]);
+             $_SESSION['flash_error'] = 'Произошла ошибка';
+         }
+
+@@ @@
+                     $_SESSION['flash_error'] = 'Ошибка при принятии заявки';
+                 }
+             }
+-        } catch (\Exception $e) {
+-            Logger::error("Accept friend request error", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Accept friend request error", ['error' => $exception->getMessage()]);
+             $_SESSION['flash_error'] = 'Произошла ошибка';
+         }
+
+@@ @@
+                     $_SESSION['flash_error'] = 'Ошибка при отклонении заявки';
+                 }
+             }
+-        } catch (\Exception $e) {
+-            Logger::error("Reject friend request error", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Reject friend request error", ['error' => $exception->getMessage()]);
+             $_SESSION['flash_error'] = 'Произошла ошибка';
+         }
+
+@@ @@
+                     $_SESSION['flash_error'] = 'Ошибка при удалении друга';
+                 }
+             }
+-        } catch (\Exception $e) {
+-            Logger::error("Remove friend error", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Remove friend error", ['error' => $exception->getMessage()]);
+             $_SESSION['flash_error'] = 'Произошла ошибка';
+         }
+    ----------- end diff -----------
+
+Applied rules:
+ * FlipTypeControlToUseExclusiveTypeRector
+ * ExplicitBoolCompareRector
+ * CatchExceptionNameMatchingTypeRector
+ * EncapsedStringsToSprintfRector
+ * NewlineAfterStatementRector
+ * ReadOnlyPropertyRector
+
+
+9) src/Controllers/HomeController.php:9
+
+    ---------- begin diff ----------
+@@ @@
+
+ class HomeController extends Controller
+ {
+-    private DramaRepository $dramaRepository;
+-    private UserDramaRepository $userDramaRepository;
++    private readonly DramaRepository $dramaRepository;
+
++    private readonly UserDramaRepository $userDramaRepository;
++
+     public function __construct()
+     {
+         parent::__construct();
+@@ @@
+                 'search' => $_GET['search'] ?? '',
+                 'selectedCountry' => $_GET['country'] ?? ''
+             ]);
+-        } catch (\Exception $e) {
+-            Logger::error("Home page error", ['error' => $e->getMessage()]);
+-            throw $e;
++        } catch (\Exception $exception) {
++            Logger::error("Home page error", ['error' => $exception->getMessage()]);
++            throw $exception;
+         }
+     }
+ }
+    ----------- end diff -----------
+
+Applied rules:
+ * CatchExceptionNameMatchingTypeRector
+ * NewlineAfterStatementRector
+ * ReadOnlyPropertyRector
+
+
+10) src/Controllers/MyListController.php:1
+
+    ---------- begin diff ----------
+@@ @@
+
+ namespace DoramaTracker\Controllers;
+
++use DoramaTracker\DTO\DramaDTO;
+ use DoramaTracker\Core\Controller;
+ use DoramaTracker\Core\Exceptions\AuthException;
+ use DoramaTracker\Core\Exceptions\ValidationException;
+@@ @@
+
+ class MyListController extends Controller
+ {
+-    private UserDramaRepository $userDramaRepository;
+-    private DramaRepository $dramaRepository;
++    private readonly UserDramaRepository $userDramaRepository;
+
++    private readonly DramaRepository $dramaRepository;
++
+     public function __construct()
+     {
+         parent::__construct();
+@@ @@
+
+             $stats = [
+                 'total' => count($itemsArray),
+-                'watched' => count(array_filter($itemsArray, fn($i) => $i['status'] === 'Просмотрено')),
+-                'in_progress' => count(array_filter($itemsArray, fn($i) => $i['status'] === 'В процессе')),
+-                'planning' => count(array_filter($itemsArray, fn($i) => $i['status'] === 'В планах'))
++                'watched' => count(array_filter($itemsArray, fn($i): bool => $i['status'] === 'Просмотрено')),
++                'in_progress' => count(array_filter($itemsArray, fn($i): bool => $i['status'] === 'В процессе')),
++                'planning' => count(array_filter($itemsArray, fn($i): bool => $i['status'] === 'В планах'))
+             ];
+
+             $statuses = ['Просмотрено', 'В процессе', 'В планах', 'Брошено'];
+@@ @@
+             }
+
+             $drama = $this->dramaRepository->findById($dramaId);
+-            if (!$drama) {
++            if (!$drama instanceof DramaDTO) {
+                 throw new ValidationException('Дорама с таким ID не найдена');
+             }
+
+@@ @@
+                     'drama_id' => $dramaId,
+                     'drama_title' => $drama->title
+                 ]);
+-                $_SESSION['flash_success'] = "Дорама '{$drama->title}' добавлена в ваш список";
++                $_SESSION['flash_success'] = sprintf("Дорама '%s' добавлена в ваш список", $drama->title);
+             } else {
+                 throw new \Exception('Failed to add drama');
+             }
+@@ @@
+                     'list_item_id' => $id,
+                     'rating' => $rating
+                 ]);
+-                $_SESSION['flash_success'] = $rating ? "Оценка {$rating}/10 сохранена" : 'Оценка удалена';
++                $_SESSION['flash_success'] = $rating ? sprintf('Оценка %d/10 сохранена', $rating) : 'Оценка удалена';
+             } else {
+                 throw new \Exception('Failed to update rating');
+             }
+@@ @@
+                 throw new ValidationException('ID записи обязателен');
+             }
+
+-            if (empty($review)) {
++            if ($review === '' || $review === '0') {
+                 throw new ValidationException('Текст рецензии не может быть пустым');
+             }
+    ----------- end diff -----------
+
+Applied rules:
+ * FlipTypeControlToUseExclusiveTypeRector
+ * ExplicitBoolCompareRector
+ * EncapsedStringsToSprintfRector
+ * NewlineAfterStatementRector
+ * ReadOnlyPropertyRector
+ * DisallowedEmptyRuleFixerRector
+ * AddArrowFunctionReturnTypeRector
+
+
+11) src/Controllers/ProfileController.php:1
+
+    ---------- begin diff ----------
+@@ @@
+
+ namespace DoramaTracker\Controllers;
+
++use DoramaTracker\DTO\UserDTO;
+ use DoramaTracker\Core\Controller;
+ use DoramaTracker\Core\Exceptions\AuthException;
+ use DoramaTracker\Core\Exceptions\NotFoundException;
+@@ @@
+
+ class ProfileController extends Controller
+ {
+-    private UserRepository $userRepository;
+-    private UserDramaRepository $userDramaRepository;
++    private readonly UserRepository $userRepository;
+
++    private readonly UserDramaRepository $userDramaRepository;
++
+     public function __construct()
+     {
+         parent::__construct();
+@@ @@
+             }
+
+             $user = $this->userRepository->findByUsername($username);
+-            if (!$user) {
+-                throw new NotFoundException("Пользователь '{$username}' не найден");
++            if (!$user instanceof UserDTO) {
++                throw new NotFoundException(sprintf("Пользователь '%s' не найден", $username));
+             }
+
+             $isOwner = $this->currentUser && $this->currentUser['id'] === $user->id;
+@@ @@
+     #[Route('/profile')]
+     public function myProfile(array $params): string
+     {
+-        try {
+-            $this->requireAuth();
+-            $this->redirect('/profile/' . $this->currentUser['username']);
+-        } catch (AuthException $e) {
+-            throw $e;
+-        }
++        $this->requireAuth();
++        $this->redirect('/profile/' . $this->currentUser['username']);
++
+         return '';
+     }
+
+@@ @@
+
+             if ($file['size'] > $maxSize) {
+                 $maxSizeMB = $maxSize / 1024 / 1024;
+-                throw new ValidationException("Максимальный размер файла: {$maxSizeMB}MB");
++                throw new ValidationException(sprintf('Максимальный размер файла: %sMB', $maxSizeMB));
+             }
+
+             $uploadDir = __DIR__ . '/../../public/uploads/avatars/';
+-            if (!is_dir($uploadDir)) {
+-                if (!mkdir($uploadDir, 0777, true)) {
+-                    throw new \Exception('Не удалось создать директорию для загрузки');
+-                }
++            if (!is_dir($uploadDir) && !mkdir($uploadDir, 0777, true)) {
++                throw new \Exception('Не удалось создать директорию для загрузки');
+             }
+
+-            $extension = strtolower(pathinfo($file['name'], PATHINFO_EXTENSION));
++            $extension = strtolower(pathinfo((string) $file['name'], PATHINFO_EXTENSION));
+             $allowedExtensions = ['jpg', 'jpeg', 'png', 'gif', 'webp'];
+
+             if (!in_array($extension, $allowedExtensions)) {
+@@ @@
+                 throw new ValidationException('Имя пользователя не может превышать 50 символов');
+             }
+
+-            if (!preg_match('/^[a-zA-Z0-9_]+$/', $username)) {
++            if (!preg_match('/^\w+$/', $username)) {
+                 throw new ValidationException('Имя пользователя может содержать только буквы, цифры и underscore');
+             }
+    ----------- end diff -----------
+
+Applied rules:
+ * SimplifyRegexPatternRector
+ * FlipTypeControlToUseExclusiveTypeRector
+ * CombineIfRector
+ * ExplicitBoolCompareRector
+ * CatchExceptionNameMatchingTypeRector
+ * EncapsedStringsToSprintfRector
+ * NewlineAfterStatementRector
+ * RemoveDeadTryCatchRector
+ * NullToStrictStringFuncCallArgRector
+ * ReadOnlyPropertyRector
+
+
+12) src/Core/Config.php:6
+
+    ---------- begin diff ----------
+@@ @@
+ class Config
+ {
+     private static array $config = [];
++
+     private static ?Config $instance = null;
+
+     private function __construct()
+@@ @@
+
+     public static function getInstance(): self
+     {
+-        if (self::$instance === null) {
++        if (!self::$instance instanceof \DoramaTracker\Core\Config) {
+             self::$instance = new self();
+         }
++
+         return self::$instance;
+     }
+
+@@ @@
+     public function load(string $configPath): void
+     {
+         if (!file_exists($configPath)) {
+-            throw new AppException("Config file not found: {$configPath}");
++            throw new AppException('Config file not found: ' . $configPath);
+         }
+
+         self::$config = require $configPath;
+@@ @@
+             if (!isset($value[$segment])) {
+                 return $default;
+             }
++
+             $value = $value[$segment];
+         }
+
+@@ @@
+         try {
+             $this->get($key);
+             return true;
+-        } catch (\Exception $e) {
++        } catch (\Exception) {
+             return false;
+         }
+     }
+    ----------- end diff -----------
+
+Applied rules:
+ * FlipTypeControlToUseExclusiveTypeRector
+ * EncapsedStringsToSprintfRector
+ * NewlineAfterStatementRector
+ * RemoveUnusedVariableInCatchRector
+
+
+13) src/Core/Controller.php:7
+
+    ---------- begin diff ----------
+@@ @@
+ abstract class Controller
+ {
+     protected ?array $currentUser = null;
++
+     protected Config $config;
+
+     public function __construct()
+@@ @@
+
+         if (!file_exists($viewFile)) {
+             Logger::error("View not found", ['view' => $view]);
+-            throw new NotFoundException("View not found: {$view}");
++            throw new NotFoundException('View not found: ' . $view);
+         }
+
+         ob_start();
+@@ @@
+
+     protected function redirect(string $url): void
+     {
+-        header("Location: {$url}");
++        header('Location: ' . $url);
+         exit;
+     }
+    ----------- end diff -----------
+
+Applied rules:
+ * EncapsedStringsToSprintfRector
+ * NewlineAfterStatementRector
+
+
+14) src/Core/Database.php:8
+
+    ---------- begin diff ----------
+@@ @@
+ class Database
+ {
+     private static ?Database $instance = null;
++
+     private ?PDO $connection = null;
+-    private Config $config;
+
++    private readonly Config $config;
++
+     private function __construct()
+     {
+         $this->config = Config::getInstance();
+@@ @@
+
+     public static function getInstance(): self
+     {
+-        if (self::$instance === null) {
++        if (!self::$instance instanceof \DoramaTracker\Core\Database) {
+             self::$instance = new self();
+         }
++
+         return self::$instance;
+     }
+
+@@ @@
+             if ($driver === 'sqlite') {
+                 $dbPath = $this->config->get('database.path', __DIR__ . '/../../database/dorama_tracker.sqlite');
+
+-                if (!str_starts_with($dbPath, '/') && !str_starts_with($dbPath, 'C:')) {
++                if (!str_starts_with((string) $dbPath, '/') && !str_starts_with((string) $dbPath, 'C:')) {
+                     $dbPath = __DIR__ . '/../../' . $dbPath;
+                 }
+
+-                $dbDir = dirname($dbPath);
++                $dbDir = dirname((string) $dbPath);
+                 if (!is_dir($dbDir)) {
+                     mkdir($dbDir, 0777, true);
+                 }
+
+-                $dsn = "sqlite:{$dbPath}";
++                $dsn = 'sqlite:' . $dbPath;
+                 $this->connection = new PDO($dsn);
+                 $this->connection->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+                 $this->connection->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
+                 $this->connection->exec("PRAGMA foreign_keys = ON");
+             } else {
+-                throw new DatabaseException("Unsupported database driver: {$driver}");
++                throw new DatabaseException('Unsupported database driver: ' . $driver);
+             }
+
+             Logger::info("Database connected successfully", ['driver' => $driver]);
+-        } catch (PDOException $e) {
+-            Logger::error("Database connection failed", ['error' => $e->getMessage()]);
+-            throw new DatabaseException("Failed to connect to database: " . $e->getMessage());
++        } catch (PDOException $pdoException) {
++            Logger::error("Database connection failed", ['error' => $pdoException->getMessage()]);
++            throw new DatabaseException("Failed to connect to database: " . $pdoException->getMessage());
+         }
+     }
+
+     public function getConnection(): PDO
+     {
+-        if ($this->connection === null) {
++        if (!$this->connection instanceof \PDO) {
+             $this->connect();
+         }
++
+         return $this->connection;
+     }
+    ----------- end diff -----------
+
+Applied rules:
+ * FlipTypeControlToUseExclusiveTypeRector
+ * CatchExceptionNameMatchingTypeRector
+ * EncapsedStringsToSprintfRector
+ * NewlineAfterStatementRector
+ * NullToStrictStringFuncCallArgRector
+ * ReadOnlyPropertyRector
+
+
+15) src/Core/Exceptions/ValidationException.php:3
+
+    ---------- begin diff ----------
+@@ @@
+
+ class ValidationException extends AppException
+ {
+-    protected array $errors = [];
+-
+-    public function __construct(string $message = "Validation failed", array $errors = [], int $code = 400)
++    public function __construct(string $message = "Validation failed", protected array $errors = [], int $code = 400)
+     {
+         parent::__construct($message, $code);
+-        $this->errors = $errors;
+     }
+
+     public function getErrors(): array
+    ----------- end diff -----------
+
+Applied rules:
+ * ClassPropertyAssignToConstructorPromotionRector
+
+
+16) src/Core/Logger.php:1
+
+    ---------- begin diff ----------
+@@ @@
+
+ namespace DoramaTracker\Core;
+
++use Monolog\LogRecord;
+ use Monolog\Logger as MonologLogger;
+ use Monolog\Handler\StreamHandler;
+ use Monolog\Handler\NativeMailerHandler;
+@@ @@
+ class Logger
+ {
+     private static ?MonologLogger $logger = null;
++
+     private static ?Config $config = null;
+
+     public static function init(Config $config): void
+@@ @@
+         $logPath = $config->get('logging.path', __DIR__ . '/../../logs/app.log');
+         $logLevel = $config->get('logging.level', 'debug');
+
+-        $logDir = dirname($logPath);
++        $logDir = dirname((string) $logPath);
+         if (!is_dir($logDir)) {
+             mkdir($logDir, 0777, true);
+         }
+
+-        $streamHandler = new StreamHandler($logPath, Level::fromName(strtoupper($logLevel)));
++        $streamHandler = new StreamHandler($logPath, Level::fromName(strtoupper((string) $logLevel)));
+         self::$logger->pushHandler($streamHandler);
+
+         if ($config->get('app.debug', false)) {
+-            self::$logger->pushProcessor(function ($record) {
++            self::$logger->pushProcessor(function (array $record): LogRecord {
+                 $record['extra']['memory'] = memory_get_usage();
+                 $record['extra']['peak_memory'] = memory_get_peak_usage();
+                 return $record;
+@@ @@
+
+     public static function getLogger(): MonologLogger
+     {
+-        if (self::$logger === null) {
++        if (!self::$logger instanceof MonologLogger) {
+             throw new AppException("Logger not initialized");
+         }
++
+         return self::$logger;
+     }
+    ----------- end diff -----------
+
+Applied rules:
+ * FlipTypeControlToUseExclusiveTypeRector
+ * NewlineAfterStatementRector
+ * NullToStrictStringFuncCallArgRector
+ * StrictArrayParamDimFetchRector
+ * ClosureReturnTypeRector
+
+
+17) src/Core/Model.php:7
+
+    ---------- begin diff ----------
+@@ @@
+ abstract class Model
+ {
+     protected static string $table = '';
++
+     protected static string $primaryKey = 'id';
++
+     protected array $attributes = [];
++
+     protected array $fillable = [];
++
+     protected array $hidden = [];
++
+     protected bool $exists = false;
++
+     protected static Database $db;
+
+     public function __construct(array $attributes = [])
+@@ @@
+     public function fill(array $attributes): self
+     {
+         foreach ($attributes as $key => $value) {
+-            if (empty($this->fillable) || in_array($key, $this->fillable)) {
++            if ($this->fillable === [] || in_array($key, $this->fillable)) {
+                 $this->attributes[$key] = $value;
+             }
+         }
++
+         return $this;
+     }
+
+@@ @@
+
+     public function setAttribute(string $key, $value): self
+     {
+-        if (empty($this->fillable) || in_array($key, $this->fillable)) {
++        if ($this->fillable === [] || in_array($key, $this->fillable)) {
+             $this->attributes[$key] = $value;
+         }
++
+         return $this;
+     }
+
+@@ @@
+             if ($this->exists) {
+                 return $this->update();
+             }
++
+             return $this->insert();
+-        } catch (\Exception $e) {
++        } catch (\Exception $exception) {
+             Logger::error("Failed to save model", [
+                 'model' => static::class,
+-                'error' => $e->getMessage()
++                'error' => $exception->getMessage()
+             ]);
+-            throw new DatabaseException("Failed to save: " . $e->getMessage());
++            throw new DatabaseException("Failed to save: " . $exception->getMessage());
+         }
+     }
+
+@@ @@
+         $placeholders = ':' . implode(', :', $columns);
+         $columnsList = implode(', ', $columns);
+
+-        $sql = "INSERT INTO " . static::$table . " ({$columnsList}) VALUES ({$placeholders})";
++        $sql = "INSERT INTO " . static::$table . sprintf(' (%s) VALUES (%s)', $columnsList, $placeholders);
+
+         $stmt = self::$db->prepare($sql);
+         $result = $stmt->execute($this->attributes);
+@@ @@
+         $columns = array_keys($this->attributes);
+         $setClause = implode(' = :', $columns) . ' = :' . end($columns);
+
+-        $sql = "UPDATE " . static::$table . " SET {$setClause} WHERE " . static::$primaryKey . " = :_pk";
++        $sql = "UPDATE " . static::$table . sprintf(' SET %s WHERE ', $setClause) . static::$primaryKey . " = :_pk";
+         $this->attributes['_pk'] = $this->attributes[static::$primaryKey];
+
+         $stmt = self::$db->prepare($sql);
+@@ @@
+                 $model->exists = true;
+                 return $model;
+             }
++
+             return null;
+-        } catch (\Exception $e) {
++        } catch (\Exception $exception) {
+             Logger::error("Failed to find model", [
+                 'model' => static::class,
+                 'id' => $id,
+-                'error' => $e->getMessage()
++                'error' => $exception->getMessage()
+             ]);
+             return null;
+         }
+@@ @@
+     public static function where(string $column, string $operator, $value): array
+     {
+         try {
+-            $sql = "SELECT * FROM " . static::$table . " WHERE {$column} {$operator} :value";
++            $sql = "SELECT * FROM " . static::$table . sprintf(' WHERE %s %s :value', $column, $operator);
+             $stmt = self::$db->execute($sql, ['value' => $value]);
+             $results = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+@@ @@
+                 $model->exists = true;
+                 $models[] = $model;
+             }
++
+             return $models;
+-        } catch (\Exception $e) {
++        } catch (\Exception $exception) {
+             Logger::error("Failed to execute where query", [
+                 'model' => static::class,
+-                'error' => $e->getMessage()
++                'error' => $exception->getMessage()
+             ]);
+             return [];
+         }
+@@ @@
+                 $model->exists = true;
+                 $models[] = $model;
+             }
++
+             return $models;
+-        } catch (\Exception $e) {
++        } catch (\Exception $exception) {
+             Logger::error("Failed to fetch all models", [
+                 'model' => static::class,
+-                'error' => $e->getMessage()
++                'error' => $exception->getMessage()
+             ]);
+             return [];
+         }
+@@ @@
+         foreach ($this->hidden as $hidden) {
+             unset($data[$hidden]);
+         }
++
+         return $data;
+     }
+    ----------- end diff -----------
+
+Applied rules:
+ * SimplifyEmptyCheckOnEmptyArrayRector
+ * CatchExceptionNameMatchingTypeRector
+ * EncapsedStringsToSprintfRector
+ * NewlineAfterStatementRector
+
+
+18) src/Core/Router.php:12
+
+    ---------- begin diff ----------
+@@ @@
+ class Router
+ {
+     private array $routes = [];
+-    private Config $config;
+-    private array $skipPaths;
+
++    private readonly Config $config;
++
++    private readonly array $skipPaths;
++
+     public function __construct()
+     {
+         $this->config = Config::getInstance();
+@@ @@
+
+                 foreach ($methods as $httpMethod) {
+                     $this->addRoute(
+-                        strtoupper($httpMethod),
++                        strtoupper((string) $httpMethod),
+                         $route->path,
+                         [$controllerClass, $method->getName()]
+                     );
+@@ @@
+
+     public function addRoute(string $method, string $path, callable|array $handler): void
+     {
+-        $pattern = preg_replace('/\{([a-zA-Z0-9_]+)\}/', '(?P<$1>[^/]+)', $path);
++        $pattern = preg_replace('/\{(\w+)\}/', '(?P<$1>[^/]+)', $path);
+         $pattern = '#^' . $pattern . '$#';
+         $this->routes[] = [
+             'method' => strtoupper($method),
+@@ @@
+         $method = $_SERVER['REQUEST_METHOD'];
+
+         if ($method === 'POST' && isset($_POST['_method'])) {
+-            return strtoupper($_POST['_method']);
++            return strtoupper((string) $_POST['_method']);
+         }
+
+         return $method;
+@@ @@
+
+         if ($method === 'POST') {
+             $contentType = $_SERVER['CONTENT_TYPE'] ?? '';
+-            if (strpos($contentType, 'application/json') !== false) {
++            if (str_contains((string) $contentType, 'application/json')) {
+                 $input = file_get_contents('php://input');
+                 $params = json_decode($input, true) ?? [];
+                 if (json_last_error() !== JSON_ERROR_NONE) {
+@@ @@
+             $input = file_get_contents('php://input');
+
+             $contentType = $_SERVER['CONTENT_TYPE'] ?? '';
+-            if (strpos($contentType, 'application/json') !== false) {
++            if (str_contains((string) $contentType, 'application/json')) {
+                 $params = json_decode($input, true) ?? [];
+                 if (json_last_error() !== JSON_ERROR_NONE) {
+                     throw new ValidationException("Invalid JSON data");
+@@ @@
+     public function shouldSkipLogging(string $path): bool
+     {
+         foreach ($this->skipPaths as $skipPath) {
+-            if (str_starts_with($path, $skipPath)) {
++            if (str_starts_with($path, (string) $skipPath)) {
+                 return true;
+             }
+         }
++
+         return false;
+     }
+
+@@ @@
+                 $requestInfo
+             );
+
+-            $loggingMiddleware->handle(function () use ($url, $method) {
++            $loggingMiddleware->handle(function () use ($url, $method): void {
+                 $this->executeRoute($url, $method);
+             });
+         }
+@@ @@
+     private function executeRoute(string $url, string $method): void
+     {
+         try {
+-            if ($method === 'POST' && isset($_POST['_method'])) {
+-                $method = strtoupper($_POST['_method']);
+-            } else {
+-                $method = strtoupper($method);
+-            }
++            $method = $method === 'POST' && isset($_POST['_method']) ? strtoupper((string) $_POST['_method']) : strtoupper($method);
+
+             Logger::info("Route dispatch", ['url' => $url, 'method' => $method]);
+
+@@ @@
+                         $methodName = $handler[1];
+                         echo $controller->$methodName($params);
+                     }
++
+                     return;
+                 }
+             }
+
+-            throw new NotFoundException("Route not found: {$method} {$url}");
++            throw new NotFoundException(sprintf('Route not found: %s %s', $method, $url));
+         } catch (NotFoundException $e) {
+             $this->handleError($e, 404);
+         } catch (ValidationException $e) {
+@@ @@
+         $isDebug = $this->config->get('app.debug', false);
+
+         Logger::error($e->getMessage(), [
+-            'exception' => get_class($e),
++            'exception' => $e::class,
+             'code' => $e->getCode(),
+             'file' => $e->getFile(),
+             'line' => $e->getLine(),
+@@ @@
+             }
+         }
+
+-        $errorView = __DIR__ . "/../../views/errors/{$statusCode}.php";
++        $errorView = __DIR__ . sprintf('/../../views/errors/%d.php', $statusCode);
+         if (!file_exists($errorView)) {
+             $errorView = __DIR__ . "/../../views/errors/error.php";
+         }
+@@ @@
+             $errorCode = $statusCode;
+             require $errorView;
+         } else {
+-            echo "<h1>Error {$statusCode}</h1>";
+-            echo "<p>{$e->getMessage()}</p>";
++            echo sprintf('<h1>Error %d</h1>', $statusCode);
++            echo sprintf('<p>%s</p>', $e->getMessage());
+         }
+     }
+
+@@ @@
+     private function isAjaxRequest(): bool
+     {
+         return !empty($_SERVER['HTTP_X_REQUESTED_WITH']) &&
+-            strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) == 'xmlhttprequest';
++            strtolower((string) $_SERVER['HTTP_X_REQUESTED_WITH']) === 'xmlhttprequest';
+     }
+
+     private function getErrorMessage(int $code): string
+    ----------- end diff -----------
+
+Applied rules:
+ * UseIdenticalOverEqualWithSameTypeRector
+ * SimplifyRegexPatternRector
+ * SimplifyIfElseToTernaryRector
+ * EncapsedStringsToSprintfRector
+ * NewlineAfterStatementRector
+ * ClassOnObjectRector
+ * StrContainsRector
+ * NullToStrictStringFuncCallArgRector
+ * ReadOnlyPropertyRector
+ * AddClosureVoidReturnTypeWhereNoReturnRector
+
+
+19) src/Middleware/RequestLoggingMiddleware.php:7
+
+    ---------- begin diff ----------
+@@ @@
+
+ class RequestLoggingMiddleware
+ {
+-    private LoggerInterface $logger;
+-    private array $requestInfo;
+-
+-    public function __construct(
+-        LoggerInterface $logger,
+-        array $requestInfo = []
+-    ) {
+-        $this->logger = $logger;
+-        $this->requestInfo = $requestInfo;
++    public function __construct(private readonly LoggerInterface $logger, private array $requestInfo = [])
++    {
+     }
+
+     public function handle(callable $next): void
+    ----------- end diff -----------
+
+Applied rules:
+ * ClassPropertyAssignToConstructorPromotionRector
+ * ReadOnlyPropertyRector
+
+
+20) src/Repositories/DramaRepository.php:8
+
+    ---------- begin diff ----------
+@@ @@
+
+ class DramaRepository
+ {
+-    private Database $db;
++    private readonly Database $db;
+
+     public function __construct()
+     {
+@@ @@
+             if ($result) {
+                 return DramaDTO::fromArray($result);
+             }
++
+             return null;
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to find drama by id", ['id' => $id, 'error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to find drama by id", ['id' => $id, 'error' => $exception->getMessage()]);
+             return null;
+         }
+     }
+@@ @@
+
+             if ($search) {
+                 $conditions[] = "d.title LIKE :search";
+-                $params['search'] = "%{$search}%";
++                $params['search'] = sprintf('%%%s%%', $search);
+             }
++
+             if ($country) {
+                 $conditions[] = "d.country_flag = :country";
+                 $params['country'] = $country;
+             }
+
+-            if (!empty($conditions)) {
++            if ($conditions !== []) {
+                 $whereClause = " WHERE " . implode(" AND ", $conditions);
+                 $sql .= $whereClause;
+                 $countSql .= $whereClause;
+@@ @@
+                 'per_page' => $perPage,
+                 'last_page' => ceil($total / $perPage)
+             ];
+-        } catch (\Exception $e) {
+-            Logger::error("Failed to get dramas", ['error' => $e->getMessage()]);
++        } catch (\Exception $exception) {
++            Logger::error("Failed to get dramas", ['error' => $exception->getMessage()]);
+             return ['data' => [], 'total' => 0, 'current_page' => 1, 'per_page' => $perPage, 'last_page' => 1];
+         }
+     }
+    ----------- end diff -----------
+
+Applied rules:
+ * CatchExceptionNameMatchingTypeRector
+ * EncapsedStringsToSprintfRector
+ * NewlineAfterStatementRector
+ * ReadOnlyPropertyRector
+ * DisallowedEmptyRuleFixerRector
+
+
+ [OK] 20 files have been changed by Rector                                                                              
+

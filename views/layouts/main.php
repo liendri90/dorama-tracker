@@ -56,6 +56,25 @@
             background: #34495e;
         }
 
+        .nav form {
+            display: inline;
+        }
+
+        .nav button {
+            background: none;
+            border: none;
+            color: white;
+            cursor: pointer;
+            margin-left: 20px;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .nav button:hover {
+            background: #34495e;
+        }
+
         .main {
             min-height: calc(100vh - 160px);
         }
@@ -186,12 +205,16 @@
         <div class="nav">
             <a href="/catalog">Каталог</a>
             <?php if ($currentUser): ?>
-                <a href="/dashboard">Дашборд</a>
+                <a href="/dashboard">Главная</a>
                 <a href="/my-list">Мой список</a>
                 <a href="/friends">Друзья</a>
                 <a href="/profile/<?= htmlspecialchars($currentUser['username']) ?>">Профиль</a>
-                <form method="POST" action="/logout" style="display: inline;">
-                    <button type="submit" style="background: none; border: none; color: white; cursor: pointer;">Выйти</button>
+                <?php if (($currentUser['role'] ?? '') === \DoramaTracker\Enums\UserRole::ADMIN->value): ?>
+                    <a href="/admin">Админ-панель</a>
+                <?php endif; ?>
+                <form method="POST" action="/logout">
+                    <input type="hidden" name="csrf_token" value="<?= $_SESSION['csrf_token'] ?? '' ?>">
+                    <button type="submit">Выйти</button>
                 </form>
             <?php else: ?>
                 <a href="/login">Вход</a>

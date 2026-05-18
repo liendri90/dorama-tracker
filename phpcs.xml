@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<ruleset name="DoramaTracker PHP 8.5 Migration">
+    <description>Проверка совместимости кода с PHP 8.5</description>
+
+    <file>src/</file>
+
+    <exclude-pattern>vendor/</exclude-pattern>
+    <exclude-pattern>views/</exclude-pattern>
+
+    <rule ref="PHPCompatibility"/>
+
+    <config name="testVersion" value="8.5"/>
+
+    <arg name="colors"/>
+    <arg value="p"/>
+    <arg name="report" value="full"/>
+</ruleset>

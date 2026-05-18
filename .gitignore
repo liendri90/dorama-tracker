@@ -1,0 +1,42 @@
+# Composer
+/vendor/
+composer.lock
+composer.phar
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+/logs/*.log
+/logs/*.log.*
+!logs/.gitkeep
+
+# Uploads
+/public/uploads/avatars/*
+/public/uploads/posters/*
+!public/uploads/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PHP
+*.log
+error_log
+php_errors.log
+
+# Cache
+.cache/
+.cache/*
